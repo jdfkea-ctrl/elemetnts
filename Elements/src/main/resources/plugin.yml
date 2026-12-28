@@ -1,0 +1,11 @@
+name: Elements
+version: '1.0'
+main: me.elements.ElementsPlugin
+api-version: '1.21'
+commands:
+  element:
+    description: Elements commands
+    aliases: [el]
+permissions:
+  elements.admin:
+    default: op

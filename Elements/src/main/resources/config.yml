@@ -1,0 +1,53 @@
+# All times are in seconds. Damage and health are in HEARTS. Chances are 0 to 1.
+random-element-on-join: true
+mythics: [blood, metal, time]     # never given randomly, only with /element set
+energy:
+  start: 1
+  lose-on-death: false
+  multiplier:                     # cooldown multiplier at each energy level
+    '1': 1.5
+    '2': 1.25
+    '3': 1.0
+    '4': 0.8
+    '5': 0.6
+keybinds:                         # ability1, ability2, info or none
+  f: ability1
+  shift-f: ability2
+  shift-right-click: info
+elements:
+  fire:
+    ability1: {cooldown: 30, damage: 3, range: 15}
+    ability2: {cooldown: 90, duration: 15, fire-duration: 3}
+  water:
+    ability1: {cooldown: 45, duration: 3}
+    ability2: {cooldown: 40, damage: 4, range: 8, knockback: 1.6}
+  earth:
+    ability1: {cooldown: 40, duration: 8, width: 5, height: 3}
+    ability2: {cooldown: 60, duration: 10, radius: 2.5}
+  wind:
+    passive: {health-below: 3, double-jump-always: 0}
+    ability1: {cooldown: 30, damage: 3, power: 2.2}
+    ability2: {cooldown: 45, radius: 5, power: 1.3}
+  shadow:
+    ability1: {cooldown: 60, duration: 3, radius: 5, glow-duration: 20}
+    ability2: {cooldown: 90, duration: 10, radius: 6}
+  ice:
+    ability1: {cooldown: 30, duration: 3, range: 12}
+    ability2: {cooldown: 50, damage: 3, radius: 5, slow-duration: 5}
+  nature:
+    ability1: {cooldown: 45, heal: 4, radius: 20}
+    ability2: {cooldown: 60, duration: 7, range: 12}
+  light:
+    ability1: {cooldown: 30, damage: 1, shards: 4, range: 30}
+    ability2: {cooldown: 60, damage: 6, delay: 2, range: 30, radius: 1.5}
+  blood:
+    passive: {chance: 0.1, damage: 3, duration: 5}
+    ability1: {cooldown: 45, duration: 10, range: 15}
+    ability2: {cooldown: 210, cost: 2, chance: 0.5, victim-hearts: 6, duration: 60, range: 15}
+  metal:
+    ability1: {cooldown: 45, damage: 4, radius: 5, duration: 10}
+    ability2: {cooldown: 120, damage: 2, radius: 7, duration: 10, swords-per-second: 5}
+  time:
+    passive: {chance: 0.125}
+    ability1: {cooldown: 45, damage: 4, defuse-time: 3, range: 15}
+    ability2: {cooldown: 180, duration: 10, radius: 20}
